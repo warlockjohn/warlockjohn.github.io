@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2YJ2897C38.com.avdonin.glassesassistant"],
+        "components": [
+          { "/": "/thirdeye/*" }
+        ]
+      }
+    ]
+  }
+}
